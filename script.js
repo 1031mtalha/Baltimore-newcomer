@@ -18,20 +18,35 @@ document.addEventListener('DOMContentLoaded', initGuides);
 
 function initDirectoryFilter() {
   const buttons = document.querySelectorAll('.filter-btn');
+  const areaButtons = document.querySelectorAll('.area-btn');
   const cards = document.querySelectorAll('[data-org]');
+  let category = 'All';
+  let area = 'all';
+
+  function apply() {
+    cards.forEach((card) => {
+      const okCat = category === 'All' || card.dataset.category === category;
+      const a = card.dataset.area || 'both';
+      const okArea = area === 'all' || a === area || a === 'both' || a === 'state';
+      card.classList.toggle('is-hidden', !(okCat && okArea));
+    });
+  }
 
   buttons.forEach((button) => {
     button.addEventListener('click', () => {
       buttons.forEach((b) => b.classList.remove('is-active'));
       button.classList.add('is-active');
-
-      const filter = button.dataset.filter;
-      cards.forEach((card) => {
-        const show = filter === 'All' || card.dataset.category === filter;
-        card.classList.toggle('is-hidden', !show);
-      });
+      category = button.dataset.filter;
+      apply();
     });
   });
+
+  window.setAreaFilter = function (value) {
+    area = value;
+    areaButtons.forEach((b) => b.classList.toggle('is-active', b.dataset.areaFilter === value));
+    apply();
+  };
+  areaButtons.forEach((b) => b.addEventListener('click', () => window.setAreaFilter(b.dataset.areaFilter)));
 }
 
 document.addEventListener('DOMContentLoaded', initDirectoryFilter);
