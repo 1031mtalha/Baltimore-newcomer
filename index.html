@@ -1,20 +1,21 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Baltimore Newcomer QuickStart: Refugee and Newcomer Guide for Baltimore</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" data-i18n="skip">
-  <link rel="stylesheet" href="styles.css">
-  <!-- i18n:alternates:start -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Baltimore Newcomer QuickStart: Refugee and Newcomer Guide for Baltimore</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link data-i18n="skip" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+<!-- i18n:alternates:start -->
   <link rel="alternate" hreflang="en" href="./">
   <link rel="alternate" hreflang="fa-AF" href="fa/">
     <!-- i18n:alternates:end -->
-  <script>
+<script>
     (function () {
       var stored = localStorage.getItem('theme');
       var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
@@ -25,38 +26,35 @@
   </script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top">Baltimore QuickStart</a>
-    <nav class="site-nav">
-      <a href="#first-30-days">Start Here</a>
-      <a href="#get-help">Get Help</a>
-      <a href="#guides">Guides</a>
-      <a href="#directory">Directory</a>
-      <a href="#official">Official Guides</a>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
-    </nav>
-  </header>
-
-  <main id="top">
-    <section id="start-here" class="hero">
-      <p class="eyebrow-badge">Companion to Official Resources</p>
-      <h1>Welcome to Baltimore.<br>Here's where to start.</h1>
-      <p class="hero-sub">A task-first guide for newcomers, refugees, SIV holders, and new Americans in Baltimore City and Baltimore County. This site does not replace official guides. It helps you use them.</p>
-      <a class="cta-primary" href="#first-30-days">Start Here</a>
-      <br>
-      <a class="cta-link" href="#get-help">Get Help Now</a>
-      <!-- i18n:langs:start -->
+<header class="site-header">
+<a class="brand" href="#top">Baltimore QuickStart</a>
+<nav class="site-nav">
+<a href="#first-30-days">Start Here</a>
+<a href="#get-help">Get Help</a>
+<a href="#guides">Guides</a>
+<a href="#directory">Directory</a>
+<a href="#official">Official Guides</a>
+<button aria-pressed="false" class="theme-toggle" id="theme-toggle" type="button">Dark mode</button>
+</nav>
+</header>
+<main id="top">
+<section class="hero" id="start-here">
+<p class="eyebrow-badge">Companion to Official Resources</p>
+<h1>Welcome to Baltimore.<br/>Here's where to start.</h1>
+<p class="hero-sub">A task-first guide for newcomers, refugees, SIV holders, and new Americans in Baltimore City and Baltimore County. This site does not replace official guides. It helps you use them.</p>
+<a class="cta-primary" href="#first-30-days">Start Here</a>
+<br/>
+<a class="cta-link" href="#get-help">Get Help Now</a>
+<!-- i18n:langs:start -->
       <p class="hero-langs"><span class="lang-links" translate="no"><a href="./" data-gtlang="en" hreflang="en" lang="en" class="notranslate" aria-current="true">English</a> &middot; <a href="fa/" hreflang="fa-AF" lang="fa-AF" class="notranslate">دری</a> &middot; <a href="?lang=ps" data-gtlang="ps" lang="ps" class="notranslate">پښتو</a> &middot; <a href="?lang=es" data-gtlang="es" lang="es" class="notranslate">Español</a> &middot; <a href="?lang=ar" data-gtlang="ar" lang="ar" class="notranslate">العربية</a> &middot; <a href="?lang=fr" data-gtlang="fr" lang="fr" class="notranslate">Français</a> &middot; <a href="?lang=uk" data-gtlang="uk" lang="uk" class="notranslate">Українська</a> &middot; <a href="?lang=so" data-gtlang="so" lang="so" class="notranslate">Soomaali</a> &middot; <a href="?lang=ti" data-gtlang="ti" lang="ti" class="notranslate">ትግርኛ</a></span><br>Automatic translation can contain errors. For an interpreter, call 211 and ask for your language.</p>
     <!-- i18n:langs:end -->
-    </section>
-
-    <p class="disclaimer-bar">Informational only. Not legal advice. Services and eligibility change. Always verify with the official agency directly. Last reviewed: March 2026.</p>
-
-    <section id="languages" class="content-section lang-section" data-i18n="skip">
-      <p class="eyebrow-label">Languages</p>
-      <h2>Read this guide in your language</h2>
-      <p class="section-intro">Choose a language to read this page with automatic translation. Automatic translation can contain errors, so check every phone number and address against the English page. For a live interpreter, call <strong>211</strong> and say the name of your language.</p>
-      <!-- i18n:langgrid:start -->
+</section>
+<p class="disclaimer-bar">Informational only. Not legal advice. Services and eligibility change. Always verify with the official agency directly. Last reviewed: March 2026.</p>
+<section class="content-section lang-section" data-i18n="skip" id="languages">
+<p class="eyebrow-label">Languages</p>
+<h2>Read this guide in your language</h2>
+<p class="section-intro">Choose a language to read this page with automatic translation. Automatic translation can contain errors, so check every phone number and address against the English page. For a live interpreter, call <strong>211</strong> and say the name of your language.</p>
+<!-- i18n:langgrid:start -->
       <ul class="lang-grid" translate="no">
           <li><a class="lang-card" href="./" data-gtlang="en" hreflang="en" lang="en" aria-current="true"><span class="lang-native">English</span><span class="lang-english">English</span><span class="lang-note">Original page</span></a></li>
           <li><a class="lang-card" href="fa/" hreflang="fa-AF" lang="fa-AF"><span class="lang-native">دری</span><span class="lang-english">Dari</span><span class="lang-note">Translated page. Not yet checked by a Dari speaker.</span></a></li>
@@ -69,474 +67,479 @@
           <li><a class="lang-card" href="?lang=ti" data-gtlang="ti" lang="ti"><span class="lang-native">ትግርኛ</span><span class="lang-english">Tigrinya</span><span class="lang-note">Automatic translation</span></a></li>
         </ul>
     <!-- i18n:langgrid:end -->
-    </section>
-
-    <section id="lookup" class="content-section lookup-section" data-i18n="skip">
-      <p class="eyebrow-label">City or County?</p>
-      <h2>Find out which services you can use</h2>
-      <p class="section-intro">Baltimore City and Baltimore County are separate governments, and many services only serve one of them. Many County addresses still say "Baltimore, MD," so check yours here.</p>
-      <form id="lookup-form" class="lookup-form" autocomplete="on">
-        <label for="lookup-input">Street address or ZIP code</label>
-        <div class="lookup-row">
-          <input id="lookup-input" name="address" type="text" inputmode="text" placeholder="e.g. 100 Holliday St, Baltimore, MD 21202">
-          <button type="submit">Check</button>
-        </div>
-      </form>
-      <div id="lookup-result" class="lookup-result" role="status" aria-live="polite"></div>
-      <div id="lookup-map" class="lookup-map" aria-label="Map of Baltimore City and Baltimore County"></div>
-      <p class="lookup-privacy">Your address is sent to the U.S. Census Bureau's address lookup (and, if needed, OpenStreetMap) to find it. This site does not save it. A ZIP code alone is checked on this page.</p>
-    </section>
-
-    <section id="first-30-days" class="content-section">
-      <p class="eyebrow-label">First 30 Days</p>
-      <h2>Your First 30 Days in Baltimore</h2>
-      <p class="section-intro">Do these in order. Each item links to the official source. If you need help in your language, call 211, free and available 24/7 in 150+ languages.</p>
-
-      <h3 class="day-group">Day 1: Arrive and Connect</h3>
-      <ol class="day-list">
-        <li class="day-item"><span class="day-marker lead">1</span><span class="day-text">Save these numbers now: <strong>911</strong> (emergency), <strong>211</strong> (benefits &amp; referrals), <strong>311</strong> (Baltimore City services). Details in the <a href="#get-help">Get Help Now</a> section below.</span></li>
-        <li class="day-item"><span class="day-marker">2</span><span class="day-text">If you are a refugee or SIV holder, contact your resettlement agency: <a href="https://www.rescue.org/united-states/baltimore-md">IRC Baltimore</a> (2601 N Howard St, Suite 225) or <a href="https://lssnca.org/programs/refugee-and-immigrant-services/refugee-immigrant.html">LSSNCA</a>. They are your first point of contact for almost everything.</span></li>
-        <li class="day-item"><span class="day-marker">3</span><span class="day-text">If you don't have a phone yet, go to the Enoch Pratt Free Library with free wifi, computers, and no ID required. Nearest branch: <a href="https://www.prattlibrary.org">prattlibrary.org</a></span></li>
-      </ol>
-
-      <h3 class="day-group">Days 2 to 3: Documents and Benefits</h3>
-      <ol class="day-list" start="4">
-        <li class="day-item"><span class="day-marker lead">4</span><span class="day-text">Check your eligibility for state benefits through MORA (Maryland Office for Refugees and Asylees). Most programs require eligible status held for 5 years or less. &rarr; <a href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/who-is-eligible-for-benefits/">MORA eligibility page</a></span></li>
-        <li class="day-item"><span class="day-marker">5</span><span class="day-text">Schedule your refugee health screening at Baltimore Medical System Highlandtown Clinic: 3700 Fleet Street, Suite 200. &rarr; <a href="https://bmsi.org/our-programs/the-refugee-health-program/">BMS Refugee Health</a></span></li>
-        <li class="day-item"><span class="day-marker">6</span><span class="day-text">If you have children, start school enrollment. In Baltimore City, contact MESC. In Baltimore County, start at your zoned school. See <a href="#guides">micro-guide below</a>.</span></li>
-      </ol>
-
-      <h3 class="day-group">Days 4 to 7: Get Settled</h3>
-      <ol class="day-list" start="7">
-        <li class="day-item"><span class="day-marker lead">7</span><span class="day-text">Learn how to ride Baltimore MTA. Use the trip planner at <a href="https://www.mta.maryland.gov/trip-planner">mta.maryland.gov/trip-planner</a>. Pay with CharmPass (CharmCard is being phased out). See transit guide below.</span></li>
-        <li class="day-item"><span class="day-marker">8</span><span class="day-text">Get free or low-cost internet at home. Ask your caseworker about <a href="https://www.projectwaves.net">Project Waves</a> (free home wifi, select Baltimore buildings) or <a href="https://www.pcsforpeople.org/locations/baltimore/">PCs for People</a> (low-cost internet + computers).</span></li>
-        <li class="day-item"><span class="day-marker">9</span><span class="day-text">Start English classes. If newly arrived, ask your caseworker. Walk-in option: Enoch Pratt Library has free ESL classes. See ESL guide below.</span></li>
-        <li class="day-item"><span class="day-marker">10</span><span class="day-text">Look for employment services. Your resettlement agency has job readiness, resume help, and job search support. American Job Centers also available. See directory.</span></li>
-      </ol>
-
-      <h3 class="day-group">Week 2: Build Stability</h3>
-      <ol class="day-list" start="11">
-        <li class="day-item"><span class="day-marker lead">11</span><span class="day-text">Open a bank account. Many banks accept an ITIN or foreign passport. Call ahead to confirm. M&amp;T Bank and PNC have Baltimore branches with multilingual staff. Ask your caseworker for the most current option.</span></li>
-        <li class="day-item"><span class="day-marker">12</span><span class="day-text">Apply for Maryland Medicaid if you haven't already. SIV holders, refugees, and asylees are generally eligible. Apply at <a href="https://mydhrbenefits.dhr.state.md.us">mydhrbenefits.dhr.state.md.us</a> or call 1-800-332-6347.</span></li>
-        <li class="day-item"><span class="day-marker">13</span><span class="day-text">Confirm your children are registered and attending school. Follow up if you haven't received a start date. Contact the school's main office or your caseworker.</span></li>
-        <li class="day-item"><span class="day-marker">14</span><span class="day-text">Get a library card at Enoch Pratt, free with just your address. Unlocks free ebooks, language learning apps (Mango Languages), and computer time. &rarr; <a href="https://www.prattlibrary.org/library-cards">prattlibrary.org/library-cards</a></span></li>
-      </ol>
-
-      <h3 class="day-group">Weeks 3 to 4: Move Forward</h3>
-      <ol class="day-list" start="15">
-        <li class="day-item"><span class="day-marker lead">15</span><span class="day-text">Attend your first English class if you haven't started yet. BCCC Refugee and Asylum Programs offers MORA-funded ELT (free for eligible newcomers). &rarr; <a href="https://www.bccc.edu/academics/english-language-services-basic-skills/refugee-assistance-program-rap">bccc.edu, RAP</a></span></li>
-        <li class="day-item"><span class="day-marker">16</span><span class="day-text">If you are working with a caseworker, confirm your 90-day plan. Most resettlement contracts run 90 days and include employment goals, housing stability, and benefit enrollment. Know what yours covers.</span></li>
-        <li class="day-item"><span class="day-marker">17</span><span class="day-text">Connect with a community or cultural organization in Baltimore. For Afghan newcomers: The Salaam Center (410-385-4663) and ERICA serve Afghan and MENA communities. See directory below.</span></li>
-        <li class="day-item"><span class="day-marker">18</span><span class="day-text">If you need legal help with your immigration status, contact PAIR Project or CLINIC-affiliated organizations in Baltimore. Ask your caseworker for a current referral. Free legal services are available for eligible newcomers.</span></li>
-      </ol>
-
-      <p class="section-sources">Sources: Baltimore City Welcome Guide (2023), MORA program pages, 211 Maryland, BCCC RAP. Last verified March 2026.</p>
-    </section>
-
-    <section id="get-help" class="content-section">
-      <p class="eyebrow-label">Decision Tree</p>
-      <h2>Who Do I Call?</h2>
-      <p class="section-intro">Not sure which number to use? Use this chart. Translation is available for all of these. Just say "interpreter" or the name of your language when someone answers.</p>
-
-      <div class="decision-grid">
-        <div class="decision-card urgent">
-          <span class="decision-number">911</span>
-          <h3>Emergency Services</h3>
-          <p>Police, fire, or medical emergency. Use when there is immediate danger to life or safety.</p>
-          <p class="decision-when">Call when:</p>
-          <ul>
-            <li>Someone is hurt or in danger</li>
-            <li>There is a fire</li>
-            <li>A crime is happening now</li>
-            <li>Medical emergency</li>
-          </ul>
-        </div>
-        <div class="decision-card">
-          <span class="decision-number">211</span>
-          <h3>Benefits &amp; Referrals</h3>
-          <p>Free, 24/7. Available in 150+ languages. Your first call for most newcomer needs.</p>
-          <p class="decision-when">Call when:</p>
-          <ul>
-            <li>You need food, housing, or health help</li>
-            <li>You don't know where to start</li>
-            <li>Benefits navigation</li>
-            <li>Mental health crisis support</li>
-          </ul>
-        </div>
-        <div class="decision-card">
-          <span class="decision-number">311</span>
-          <h3>Baltimore City Services</h3>
-          <p>Non-emergency city issues and service requests. Also available online at <a href="https://www.baltimorecity.gov/311services">baltimorecity.gov/311services</a>.</p>
-          <p class="decision-when">Call when:</p>
-          <ul>
-            <li>Trash not picked up</li>
-            <li>Streetlight is broken</li>
-            <li>City staff won't provide interpreter. You have the right to request one at no cost</li>
-          </ul>
-        </div>
-        <div class="decision-card">
-          <span class="decision-label">MESC</span>
-          <h3>School Enrollment</h3>
-          <p>Contact the Multilingual Enrollment &amp; Support Center (MESC) for Baltimore City. In Baltimore County, start at your zoned school; the BCPS Welcome Center handles English (ESOL) screening.</p>
-          <p class="decision-when">Contact when:</p>
-          <ul>
-            <li>Enrolling a child in school</li>
-            <li>Need language support for enrollment</li>
-            <li>Questions about ESL/ELL placement</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="rights-callout">
-        <h3>Know Your Rights: Language Access</h3>
-        <p>Baltimore City staff are required to provide telephonic interpretation at no cost. If a city employee refuses to provide an interpreter, call 311 to file a complaint. You have this right.</p>
-      </div>
-    </section>
-
-    <section id="guides" class="content-section">
-      <p class="eyebrow-label">How-To Guides</p>
-      <h2>Step-by-Step for Common Tasks</h2>
-      <p class="section-intro">Click any guide to expand the steps. Every step links to an official source. Items marked <strong class="verify-flag">VERIFY</strong> should be confirmed directly with the agency before you go.</p>
-
-      <div class="guide-list">
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>How to Ride the Bus &amp; Metro</strong>
-              <small>Plan trips, buy fares, and understand the CharmPass transition.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li>Plan your trip using the <a href="https://www.mta.maryland.gov/trip-planner">MTA Trip Planner</a> at mta.maryland.gov/trip-planner. Enter your start and end address.</li>
-            <li>Pay with CharmPass. CharmCard is being phased out. Load CharmPass on your phone or buy at transit locations. <strong class="verify-flag">VERIFY</strong> current fares at <a href="https://www.mta.maryland.gov">mta.maryland.gov</a>.</li>
-            <li>If you need help using the app, ask at an Enoch Pratt Library branch. Staff can assist.</li>
-            <li>For accessibility or paratransit needs, contact MTA directly through their website.</li>
-          </ol>
-        </div>
-
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>Enroll a Child in Baltimore City Schools</strong>
-              <small>Contact MESC, gather documents, and complete placement.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li>Go to the Multilingual Enrollment and Support Center (MESC) at 200 E North Ave, Baltimore, MD 21202. Or start online: <a href="https://www.baltimorecityschools.org/enroll">baltimorecityschools.org/enroll</a></li>
-            <li>Bring: proof of address, proof of age (birth certificate or passport), immunization records, and any prior school records. <strong class="verify-flag">VERIFY</strong> the current document list before you go.</li>
-            <li>Your child will receive an ESL assessment if English is not their first language.</li>
-            <li>If you are not sure which school is zoned for your address, MESC staff can help. Interpretation is available.</li>
-          </ol>
-        </div>
-
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>Enroll in Baltimore County Schools</strong>
-              <small>Start at your zoned school. The Welcome Center in Catonsville handles English screening.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li>Start at your child's zoned school. Enrollment begins there. Use the School Locator on bcps.org to find it.</li>
-            <li>If the school recommends an English (ESOL) screening, call the BCPS Welcome Center at 443-809-6752 to book an appointment. &rarr; <a href="https://www.bcps.org/curriculum/academics/esol_and_world_languages/esol/esol_welcome_center">BCPS Welcome Center page</a></li>
-            <li>The Welcome Center is at 615 Frederick Rd, Catonsville, MD 21228.</li>
-            <li>Bring: proof of address, proof of age, immunization records, prior school records.</li>
-            <li>English language development screening will be conducted to determine placement.</li>
-          </ol>
-        </div>
-
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>Get a Refugee Health Screening</strong>
-              <small>Free health assessment for eligible newcomers. Do this early.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li>Who is eligible: Refugees, asylees, SIV holders, Afghan and Ukrainian humanitarian parolees, Cuban/Haitian entrants, see the <a href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/who-is-eligible-for-benefits/">MORA eligibility page</a>.</li>
-            <li>Go to Baltimore Medical System, Highlandtown Healthy Living Center, 3700 Fleet Street, Suite 200, Baltimore, MD 21224.</li>
-            <li>Call ahead to schedule: <a href="https://bmsi.org/our-programs/the-refugee-health-program/">bmsi.org</a>. <strong class="verify-flag">VERIFY</strong> current phone number and hours.</li>
-            <li>Bring your immigration documents and any medical records you have.</li>
-            <li>After your screening, the clinic can connect you to ongoing primary care.</li>
-            <li>If you have lost your insurance, Masjid An-Nur Community Health Center may be able to help (for uninsured patients only). Call (443) 478-8122. &rarr; <a href="https://annurfoundation.org/health-clinic">annurfoundation.org/health-clinic</a></li>
-          </ol>
-        </div>
-
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>Start English Classes (ESL/ESOL)</strong>
-              <small>Options for adults, job-seekers, and families in Baltimore.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li>If newly arrived refugee: ask your caseworker first. They can enroll you in MORA-funded English Language Training (ELT) at no cost.</li>
-            <li>BCCC Refugee Assistance Program (RAP): Baltimore City Community College offers ESL for refugees. &rarr; <a href="https://www.bccc.edu/academics/english-language-services-basic-skills/refugee-assistance-program-rap">BCCC RAP page</a></li>
-            <li>Enoch Pratt Library: free ESL classes at some branches, no caseworker required. &rarr; <a href="https://www.prattlibrary.org">prattlibrary.org</a></li>
-            <li>CASA Baltimore: ESOL classes, 2706 Pulaski Hwy. &rarr; <a href="https://wearecasa.org/esol-classes-in-baltimore/">wearecasa.org</a></li>
-            <li>CCBC (Baltimore County): continuing education ESOL. &rarr; <a href="https://www.ccbcmd.edu/Programs-and-Courses/Continuing-Education/Adult-Education/ESOL/index.html">CCBC ESOL page</a></li>
-          </ol>
-        </div>
-
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>Get a Phone &amp; Internet Access</strong>
-              <small>Free and low-cost options in Baltimore City.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li>Free home wifi: Project Waves offers free high-speed internet in select Baltimore City buildings. Ask your caseworker or building manager. &rarr; <a href="https://www.projectwaves.net/waves-home-internet">Project Waves</a></li>
-            <li>Low-cost internet + computers: PCs for People, 2901 E Biddle St, Baltimore. <strong class="verify-flag">VERIFY</strong> current walk-in hours. &rarr; <a href="https://www.pcsforpeople.org/locations/baltimore/">PCs for People</a></li>
-            <li>Free wifi + computers right now: any Enoch Pratt Free Library branch. No ID required for wifi. &rarr; <a href="https://www.prattlibrary.org">prattlibrary.org</a></li>
-            <li>Ask your resettlement agency about Lifeline, a federal program for low-income phone plans.</li>
-          </ol>
-        </div>
-
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>Avoid Job &amp; Housing Scams</strong>
-              <small>Protect yourself from common scams targeting newcomers.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li>Job scam red flags: jobs that ask you to pay money upfront, ask for bank info before hiring, or promise very high pay for little work. &rarr; <a href="https://consumer.ftc.gov/articles/job-scams">FTC job scam guide</a></li>
-            <li>Rental scam red flags: landlord asks for cash deposit before you see the apartment, price is far below market rate, landlord will not meet in person. &rarr; <a href="https://consumer.ftc.gov/articles/rental-listing-scams">FTC rental scam guide</a></li>
-            <li>Report scams to the Maryland Office of the Attorney General: <a href="https://oag.maryland.gov/i-need-to/Pages/business-complaints.aspx">oag.maryland.gov</a></li>
-            <li>Report hate incidents at <a href="https://nohomeforhate.md.gov">nohomeforhate.md.gov</a> or call the OAG hate crimes hotline.</li>
-          </ol>
-        </div>
-
-        <div class="guide" data-guide>
-          <button class="guide-toggle" type="button">
-            <span>
-              <strong>Find Housing &amp; Renter Help</strong>
-              <small>Search tools, counseling, and renter protections in Baltimore.</small>
-            </span>
-            <span class="guide-toggle-label">Show steps</span>
-          </button>
-          <ol class="guide-steps">
-            <li><strong class="verify-flag">Important note:</strong> there are no specialized housing programs specifically for new arrivals in Maryland. You will use general housing resources.</li>
-            <li>Search for housing: <a href="https://www.mdhousingsearch.org">MDHousingSearch.org</a>, free with bilingual call center support.</li>
-            <li>Housing counseling (free): Southeast CDC, 3323 Eastern Ave, Suite 200, Baltimore. &rarr; <a href="https://www.southeastcdc.org/housing-counseling/">southeastcdc.org</a></li>
-            <li>Rental assistance: Baltimore City Community Action Partnership (CAP). &rarr; <a href="https://www.bmorechildren.com/cap">bmorechildren.com/cap</a></li>
-            <li>Renter rights &amp; eviction prevention: <a href="https://www.baltimorecity.gov/dhcd/our-work/resources-for-renters">Baltimore City DHCD renters page</a></li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section id="directory" class="content-section">
-      <p class="eyebrow-label">Verified Directory</p>
-      <h2>Key Organizations in Baltimore</h2>
-      <p class="section-intro">Curated from official sources. Addresses verified where possible. Always call ahead. For a deeper search, use <a href="https://www.charmcare.org">CHARMcare.org</a>.</p>
-
-      <div class="filter-bar">
-        <button class="filter-btn is-active" data-filter="All" type="button">All</button>
-        <button class="filter-btn" data-filter="Resettlement" type="button">Resettlement</button>
-        <button class="filter-btn" data-filter="Health" type="button">Health</button>
-        <button class="filter-btn" data-filter="Education" type="button">Education / ESL</button>
-        <button class="filter-btn" data-filter="Employment" type="button">Employment</button>
-        <button class="filter-btn" data-filter="Housing" type="button">Housing</button>
-        <button class="filter-btn" data-filter="Benefits" type="button">Benefits</button>
-        <button class="filter-btn" data-filter="Digital" type="button">Digital Access</button>
-      </div>
-
-      <div class="org-grid">
-        <div class="org-card" data-org data-category="Resettlement">
-          <span class="org-tag">Resettlement</span>
-          <h3>IRC Baltimore</h3>
-          <p>International Rescue Committee, providing refugee resettlement and integration services for Baltimore metro.</p>
-          <p class="org-address">Address: 2601 N Howard St, Suite 225, Baltimore, MD 21218</p>
-          <a href="https://www.rescue.org/united-states/baltimore-md">rescue.org/united-states/baltimore-md</a>
-        </div>
-        <div class="org-card" data-org data-category="Resettlement">
-          <span class="org-tag">Resettlement</span>
-          <h3>LSSNCA Refugee &amp; Immigrant Services</h3>
-          <p>Lutheran Social Services, offering case management, mental health, and workforce support for refugees and SIV holders.</p>
-          <p class="org-address">Address: 1730 Twin Springs Rd, Suite 213-214, Baltimore area</p>
-          <a href="https://lssnca.org/programs/refugee-and-immigrant-services/refugee-immigrant.html">lssnca.org</a>
-        </div>
-        <div class="org-card" data-org data-category="Resettlement">
-          <span class="org-tag">City Office</span>
-          <h3>Baltimore City Mayor's Office of Immigrant Affairs</h3>
-          <p>Publishes the official Baltimore newcomer guide and connects immigrants to city resources.</p>
-          <p class="org-address">Address: 100 Holliday St, Baltimore, MD 21202</p>
-          <a href="https://www.baltimorecity.gov/mima">baltimorecity.gov/mima</a>
-        </div>
-        <div class="org-card" data-org data-category="Benefits">
-          <span class="org-tag">Benefits</span>
-          <h3>MORA, Maryland Office for Refugees &amp; Asylees</h3>
-          <p>State office that sets eligibility for refugee programs: employment services, ELT, health screening, cash assistance. Most programs limited to first 5 years of eligible status.</p>
-          <a href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/">dhs.maryland.gov, MORA</a>
-        </div>
-        <div class="org-card" data-org data-category="Benefits">
-          <span class="org-tag">Referrals</span>
-          <h3>211 Maryland</h3>
-          <p>24/7 statewide helpline. Translation in 150+ languages. Food, housing, health, legal, education referrals. Best first call for newcomers.</p>
-          <p class="org-address">Phone: call or text 211</p>
-          <a href="https://211md.org/resources/new-to-the-us-and-maryland/">211md.org</a>
-        </div>
-        <div class="org-card" data-org data-category="Health">
-          <span class="org-tag">Health</span>
-          <span class="org-new">New</span>
-          <h3>Masjid An-Nur Community Health Center</h3>
-          <p>Clinic operated at Masjid An-Nur mosque by volunteer physicians.</p>
-          <p class="org-note">Note: for uninsured patients only</p>
-          <p class="org-address">Address: 8020 Corporate Dr., Baltimore, MD 21236</p>
-          <p class="org-address">Hours: Saturday and Sunday, 9:00 AM to 12:00 PM</p>
-          <p class="org-address">Phone: call (443) 478-8122 to request an appointment. They will call you back.</p>
-          <a href="https://annurfoundation.org/health-clinic">annurfoundation.org/health-clinic</a>
-        </div>
-        <div class="org-card" data-org data-category="Health">
-          <span class="org-tag">Health</span>
-          <h3>Baltimore Medical System, Refugee Health</h3>
-          <p>Refugee health screening and ongoing primary care. Main MORA-listed Baltimore health access point.</p>
-          <p class="org-address">Address: 3700 Fleet St, Suite 200, Baltimore, MD 21224 (Highlandtown)</p>
-          <a href="https://bmsi.org/our-programs/the-refugee-health-program/">bmsi.org</a>
-        </div>
-        <div class="org-card" data-org data-category="Health">
-          <span class="org-tag">Health</span>
-          <h3>Healthcare Access Maryland</h3>
-          <p>Helps apply for subsidized health insurance and provides care coordination.</p>
-          <p class="org-address">Address: 1 N Charles St, Suite 900, Baltimore, MD 21202</p>
-          <a href="https://www.healthcareaccessmaryland.org">healthcareaccessmaryland.org</a>
-        </div>
-        <div class="org-card" data-org data-category="Health">
-          <span class="org-tag">Health</span>
-          <h3>Health Care for the Homeless</h3>
-          <p>Medical care, mental health, dental, and wraparound supports. Good option if uninsured or without stable housing.</p>
-          <p class="org-address">Address: 421 Fallsway, Baltimore, MD 21202</p>
-        </div>
-        <div class="org-card" data-org data-category="Education">
-          <span class="org-tag">Education</span>
-          <h3>Baltimore City Schools MESC</h3>
-          <p>Multilingual Enrollment and Support Center, offering school enrollment, ESL placement, and support for newly arrived families in Baltimore City.</p>
-          <p class="org-address">Address: 200 E North Ave, Baltimore, MD 21202</p>
-          <a href="https://www.baltimorecityschools.org/enroll">baltimorecityschools.org/enroll</a>
-        </div>
-        <div class="org-card" data-org data-category="Education">
-          <span class="org-tag">Education</span>
-          <h3>BCPS Multilingual Welcome Center</h3>
-          <p>English (ESOL) screening for Baltimore County students. Enrollment starts at the zoned school; if screening is recommended, call 443-809-6752 for an appointment.</p>
-          <p class="org-address">Address: 615 Frederick Rd, Catonsville, MD 21228</p>
-          <a href="https://www.bcps.org/curriculum/academics/esol_and_world_languages/esol/esol_welcome_center">bcps.org, Welcome Center</a>
-        </div>
-        <div class="org-card" data-org data-category="Education">
-          <span class="org-tag">ESL</span>
-          <h3>BCCC Refugee Assistance Program (RAP)</h3>
-          <p>Baltimore City Community College, offering MORA-funded English language training and refugee support services.</p>
-          <a href="https://www.bccc.edu/academics/english-language-services-basic-skills/refugee-assistance-program-rap">bccc.edu, RAP</a>
-        </div>
-        <div class="org-card" data-org data-category="Education">
-          <span class="org-tag">ESL / Access</span>
-          <h3>Enoch Pratt Free Library</h3>
-          <p>Free ESL classes, free wifi, computers, and a social worker on site. No agency affiliation needed. Open to all.</p>
-          <a href="https://www.prattlibrary.org">prattlibrary.org, find your nearest branch</a>
-        </div>
-        <div class="org-card" data-org data-category="Education">
-          <span class="org-tag">ESL</span>
-          <h3>CASA Baltimore ESOL</h3>
-          <p>ESOL classes and community services through the Baltimore Welcome Center.</p>
-          <p class="org-address">Address: 2706 Pulaski Hwy, Baltimore, MD 21224</p>
-          <a href="https://wearecasa.org/esol-classes-in-baltimore/">wearecasa.org</a>
-        </div>
-        <div class="org-card" data-org data-category="Employment">
-          <span class="org-tag">Employment</span>
-          <h3>American Job Centers, Baltimore City</h3>
-          <p>Career center support, job search, and employment services. Three locations in Baltimore City.</p>
-          <p class="org-address">Address: Eastside: 3001 E Madison St | Northwest: 2401 Liberty Heights Ave (Mondawmin) | South: 1410 Bush St</p>
-          <a href="https://labor.maryland.gov/county/bacity/">labor.maryland.gov</a>
-        </div>
-        <div class="org-card" data-org data-category="Housing">
-          <span class="org-tag">Housing</span>
-          <h3>MDHousingSearch.org</h3>
-          <p>Free online housing locator for Maryland with bilingual call center support. Start here for apartment searching.</p>
-          <a href="https://www.mdhousingsearch.org">mdhousingsearch.org</a>
-        </div>
-        <div class="org-card" data-org data-category="Housing">
-          <span class="org-tag">Housing</span>
-          <h3>Southeast CDC, Housing Counseling</h3>
-          <p>HUD-certified housing counseling for Baltimore City renters and homebuyers. Includes eviction prevention and rental counseling.</p>
-          <p class="org-address">Address: 3323 Eastern Ave, Suite 200, Baltimore, MD 21224</p>
-          <a href="https://www.southeastcdc.org/housing-counseling/">southeastcdc.org</a>
-        </div>
-        <div class="org-card" data-org data-category="Digital">
-          <span class="org-tag">Internet</span>
-          <h3>Project Waves</h3>
-          <p>Free high-speed home internet for households in select Baltimore City buildings.</p>
-          <a href="https://www.projectwaves.net/waves-home-internet">projectwaves.net</a>
-        </div>
-        <div class="org-card" data-org data-category="Digital">
-          <span class="org-tag">Internet</span>
-          <h3>PCs for People, Baltimore</h3>
-          <p>Low-cost high-speed internet and refurbished computers for income-qualifying households.</p>
-          <p class="org-note">Note: verify before visiting</p>
-          <p class="org-address">Address: 2901 E Biddle St, Baltimore, MD 21213</p>
-          <a href="https://www.pcsforpeople.org/locations/baltimore/">pcsforpeople.org</a>
-        </div>
-      </div>
-
-      <p class="section-sources">Note: verify addresses before visiting. They change. When in doubt, call ahead or check the organization's official website.</p>
-    </section>
-
-    <section id="official" class="content-section">
-      <p class="eyebrow-label">Official Sources</p>
-      <h2>Official Guides &amp; Resources</h2>
-      <p class="section-intro">This site is a companion, not a replacement. These are the authoritative sources. Go here for full information.</p>
-
-      <div class="sources-list">
-        <a class="source-card" href="https://www.baltimorecity.gov/mima/welcome-to-baltimore-guide/download">
-          <span class="source-tag">PDF</span>
-          <h3>Welcome to Baltimore Guide (2023), Baltimore City</h3>
-          <p>Official city guide from the Mayor's Office of Immigrant Affairs. Covers all services, rights, and resources. Available in English, Spanish, French, Chinese, Korean, and Arabic.</p>
-        </a>
-        <a class="source-card" href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/">
-          <span class="source-tag">GOV</span>
-          <h3>MORA, Maryland Office for Refugees &amp; Asylees</h3>
-          <p>Official state eligibility rules and program enrollment points. Best for checking if you qualify for state-funded benefits and finding specific program enrollment locations.</p>
-        </a>
-        <a class="source-card" href="https://211md.org/resources/new-to-the-us-and-maryland/">
-          <span class="source-tag">211</span>
-          <h3>211 Maryland, Immigration Help for New Marylanders</h3>
-          <p>Web version of 211's newcomer resources. ID, health, housing, legal, and more. 24/7 phone support in 150+ languages.</p>
-        </a>
-        <a class="source-card" href="https://refugeewelcome.org/state-resources/maryland/">
-          <span class="source-tag">ORG</span>
-          <h3>Refugee Welcome Collective, Maryland Resources</h3>
-          <p>Task-based statewide resource page covering cash/food, documentation, education, health, housing, legal, and more. Includes a local resource map.</p>
-          <p class="source-note">Note: this organization suspended operations in January 2025 due to a federal directive. Page may not be actively maintained. Verify any information before acting on it.</p>
-        </a>
-        <a class="source-card" href="https://www.charmcare.org">
-          <span class="source-tag">DIR</span>
-          <h3>CHARMcare, Baltimore Services Directory</h3>
-          <p>Comprehensive searchable directory for free and reduced-cost services in Baltimore City: food, housing, employment, health, education, and more.</p>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p class="footer-tagline"><strong>Baltimore Newcomer QuickStart.</strong> A companion to official resources. Not affiliated with any government agency.</p>
-    <p class="footer-disclaimer">Informational only. Not legal advice. Services and eligibility change. Verify with agencies directly before acting.</p>
-    <p class="footer-contact">To report an outdated link or incorrect information, email <a href="mailto:1031M.Talha@gmail.com">1031M.Talha@gmail.com</a>. Last reviewed: March 2026.</p>
-    <p class="footer-built-for">Built for the Afghan SIV and newcomer community in Baltimore City &amp; County.</p>
-  </footer>
-
-  <script src="script.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer data-i18n="skip"></script>
-  <script src="lookup.js" defer data-i18n="skip"></script>
-  <!-- i18n:widget:start -->
-  <div id="google_translate_element" class="gt-box"></div>
-  <script src="translate.js"></script>
-  <!-- i18n:widget:end -->
+</section>
+<section class="content-section lookup-section" data-i18n="skip" id="lookup">
+<p class="eyebrow-label">City or County?</p>
+<h2>Find out which services you can use</h2>
+<p class="section-intro">Baltimore City and Baltimore County are separate governments, and many services only serve one of them. Many County addresses still say "Baltimore, MD," so check yours here.</p>
+<form autocomplete="on" class="lookup-form" id="lookup-form">
+<label for="lookup-input">Street address or ZIP code</label>
+<div class="lookup-row">
+<input id="lookup-input" inputmode="text" name="address" placeholder="e.g. 100 Holliday St, Baltimore, MD 21202" type="text"/>
+<button type="submit">Check</button>
+</div>
+</form>
+<div aria-live="polite" class="lookup-result" id="lookup-result" role="status"></div>
+<div aria-label="Map of Baltimore City and Baltimore County" class="lookup-map" id="lookup-map"></div>
+<p class="lookup-privacy">Your address is sent to the U.S. Census Bureau's address lookup (and, if needed, OpenStreetMap) to find it. This site does not save it. A ZIP code alone is checked on this page.</p>
+</section>
+<section class="content-section" id="first-30-days">
+<p class="eyebrow-label">First 30 Days</p>
+<h2>Your First 30 Days in Baltimore</h2>
+<p class="section-intro">Do these in order. Each item links to the official source. If you need help in your language, call 211, free and available 24/7 in 150+ languages.</p>
+<h3 class="day-group">Day 1: Arrive and Connect</h3>
+<ol class="day-list">
+<li class="day-item"><span class="day-marker lead">1</span><span class="day-text">Save these numbers now: <strong>911</strong> (emergency), <strong>211</strong> (benefits &amp; referrals), <strong>311</strong> (Baltimore City services). Details in the <a href="#get-help">Get Help Now</a> section below.</span></li>
+<li class="day-item"><span class="day-marker">2</span><span class="day-text">If you are a refugee or SIV holder, contact your resettlement agency: <a href="https://www.rescue.org/united-states/baltimore-md">IRC Baltimore</a> (2601 N Howard St, Suite 225) or <a href="https://lssnca.org/programs/refugee-and-immigrant-services/refugee-immigrant.html">LSSNCA</a>. They are your first point of contact for almost everything.</span></li>
+<li class="day-item"><span class="day-marker">3</span><span class="day-text">If you don't have a phone yet, go to the Enoch Pratt Free Library with free wifi, computers, and no ID required. Nearest branch: <a href="https://www.prattlibrary.org">prattlibrary.org</a></span></li>
+</ol>
+<h3 class="day-group">Days 2 to 3: Documents and Benefits</h3>
+<ol class="day-list" start="4">
+<li class="day-item"><span class="day-marker lead">4</span><span class="day-text">Check your eligibility for state benefits through MORA (Maryland Office for Refugees and Asylees). Most programs require eligible status held for 5 years or less. → <a href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/who-is-eligible-for-benefits/">MORA eligibility page</a></span></li>
+<li class="day-item"><span class="day-marker">5</span><span class="day-text">Schedule your refugee health screening at Baltimore Medical System Highlandtown Clinic: 3700 Fleet Street, Suite 200. → <a href="https://bmsi.org/our-programs/the-refugee-health-program/">BMS Refugee Health</a></span></li>
+<li class="day-item"><span class="day-marker">6</span><span class="day-text">If you have children, start school enrollment. In Baltimore City, contact MESC. In Baltimore County, start at your zoned school. See <a href="#guides">micro-guide below</a>.</span></li>
+</ol>
+<h3 class="day-group">Days 4 to 7: Get Settled</h3>
+<ol class="day-list" start="7">
+<li class="day-item"><span class="day-marker lead">7</span><span class="day-text">Learn how to ride Baltimore MTA. Use the trip planner at <a href="https://www.mta.maryland.gov/trip-planner">mta.maryland.gov/trip-planner</a>. Pay with CharmPass (CharmCard is being phased out). See transit guide below.</span></li>
+<li class="day-item"><span class="day-marker">8</span><span class="day-text">Get free or low-cost internet at home. Ask your caseworker about <a href="https://www.projectwaves.net">Project Waves</a> (free home wifi, select Baltimore buildings) or <a href="https://www.pcsforpeople.org/locations/baltimore/">PCs for People</a> (low-cost internet + computers).</span></li>
+<li class="day-item"><span class="day-marker">9</span><span class="day-text">Start English classes. If newly arrived, ask your caseworker. Walk-in option: Enoch Pratt Library has free ESL classes. See ESL guide below.</span></li>
+<li class="day-item"><span class="day-marker">10</span><span class="day-text">Look for employment services. Your resettlement agency has job readiness, resume help, and job search support. American Job Centers also available. See directory.</span></li>
+</ol>
+<h3 class="day-group">Week 2: Build Stability</h3>
+<ol class="day-list" start="11">
+<li class="day-item"><span class="day-marker lead">11</span><span class="day-text">Open a bank account. Many banks accept an ITIN or foreign passport. Call ahead to confirm. M&amp;T Bank and PNC have Baltimore branches with multilingual staff. Ask your caseworker for the most current option.</span></li>
+<li class="day-item"><span class="day-marker">12</span><span class="day-text">Apply for Maryland Medicaid if you haven't already. SIV holders, refugees, and asylees are generally eligible. Apply at <a href="https://mydhrbenefits.dhr.state.md.us">mydhrbenefits.dhr.state.md.us</a> or call 1-800-332-6347.</span></li>
+<li class="day-item"><span class="day-marker">13</span><span class="day-text">Confirm your children are registered and attending school. Follow up if you haven't received a start date. Contact the school's main office or your caseworker.</span></li>
+<li class="day-item"><span class="day-marker">14</span><span class="day-text">Get a library card at Enoch Pratt, free with just your address. Unlocks free ebooks, language learning apps (Mango Languages), and computer time. → <a href="https://www.prattlibrary.org/library-cards">prattlibrary.org/library-cards</a></span></li>
+</ol>
+<h3 class="day-group">Weeks 3 to 4: Move Forward</h3>
+<ol class="day-list" start="15">
+<li class="day-item"><span class="day-marker lead">15</span><span class="day-text">Attend your first English class if you haven't started yet. BCCC Refugee and Asylum Programs offers MORA-funded ELT (free for eligible newcomers). → <a href="https://www.bccc.edu/academics/english-language-services-basic-skills/refugee-assistance-program-rap">bccc.edu, RAP</a></span></li>
+<li class="day-item"><span class="day-marker">16</span><span class="day-text">If you are working with a caseworker, confirm your 90-day plan. Most resettlement contracts run 90 days and include employment goals, housing stability, and benefit enrollment. Know what yours covers.</span></li>
+<li class="day-item"><span class="day-marker">17</span><span class="day-text">Connect with a community or cultural organization in Baltimore. For Afghan newcomers: The Salaam Center (410-385-4663) and ERICA serve Afghan and MENA communities. See directory below.</span></li>
+<li class="day-item"><span class="day-marker">18</span><span class="day-text">If you need legal help with your immigration status, contact PAIR Project or CLINIC-affiliated organizations in Baltimore. Ask your caseworker for a current referral. Free legal services are available for eligible newcomers.</span></li>
+</ol>
+<p class="section-sources">Sources: Baltimore City Welcome Guide (2023), MORA program pages, 211 Maryland, BCCC RAP. Last verified March 2026.</p>
+</section>
+<section class="content-section" id="get-help">
+<p class="eyebrow-label">Decision Tree</p>
+<h2>Who Do I Call?</h2>
+<p class="section-intro">Not sure which number to use? Use this chart. Translation is available for all of these. Just say "interpreter" or the name of your language when someone answers.</p>
+<div class="decision-grid">
+<div class="decision-card urgent">
+<span class="decision-number">911</span>
+<h3>Emergency Services</h3>
+<p>Police, fire, or medical emergency. Use when there is immediate danger to life or safety.</p>
+<p class="decision-when">Call when:</p>
+<ul>
+<li>Someone is hurt or in danger</li>
+<li>There is a fire</li>
+<li>A crime is happening now</li>
+<li>Medical emergency</li>
+</ul>
+</div>
+<div class="decision-card">
+<span class="decision-number">211</span>
+<h3>Benefits &amp; Referrals</h3>
+<p>Free, 24/7. Available in 150+ languages. Your first call for most newcomer needs.</p>
+<p class="decision-when">Call when:</p>
+<ul>
+<li>You need food, housing, or health help</li>
+<li>You don't know where to start</li>
+<li>Benefits navigation</li>
+<li>Mental health crisis support</li>
+</ul>
+</div>
+<div class="decision-card">
+<span class="decision-number">311</span>
+<h3>Baltimore City Services</h3>
+<p>Non-emergency city issues and service requests. Also available online at <a href="https://www.baltimorecity.gov/311services">baltimorecity.gov/311services</a>.</p>
+<p class="decision-when">Call when:</p>
+<ul>
+<li>Trash not picked up</li>
+<li>Streetlight is broken</li>
+<li>City staff won't provide interpreter. You have the right to request one at no cost</li>
+</ul>
+</div>
+<div class="decision-card">
+<span class="decision-label">MESC</span>
+<h3>School Enrollment</h3>
+<p>Contact the Multilingual Enrollment &amp; Support Center (MESC) for Baltimore City. In Baltimore County, start at your zoned school; the BCPS Welcome Center handles English (ESOL) screening.</p>
+<p class="decision-when">Contact when:</p>
+<ul>
+<li>Enrolling a child in school</li>
+<li>Need language support for enrollment</li>
+<li>Questions about ESL/ELL placement</li>
+</ul>
+</div>
+</div>
+<div class="rights-callout">
+<h3>Know Your Rights: Language Access</h3>
+<p>Baltimore City staff are required to provide telephonic interpretation at no cost. If a city employee refuses to provide an interpreter, call 311 to file a complaint. You have this right.</p>
+</div>
+</section>
+<section class="content-section" id="guides">
+<p class="eyebrow-label">How-To Guides</p>
+<h2>Step-by-Step for Common Tasks</h2>
+<p class="section-intro">Click any guide to expand the steps. Every step links to an official source. Items marked <strong class="verify-flag">VERIFY</strong> should be confirmed directly with the agency before you go.</p>
+<div class="guide-list">
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>How to Ride the Bus &amp; Metro</strong>
+<small>Plan trips, buy fares, and understand the CharmPass transition.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li>Plan your trip using the <a href="https://www.mta.maryland.gov/trip-planner">MTA Trip Planner</a> at mta.maryland.gov/trip-planner. Enter your start and end address.</li>
+<li>Pay with CharmPass. CharmCard is being phased out. Load CharmPass on your phone or buy at transit locations. <strong class="verify-flag">VERIFY</strong> current fares at <a href="https://www.mta.maryland.gov">mta.maryland.gov</a>.</li>
+<li>If you need help using the app, ask at an Enoch Pratt Library branch. Staff can assist.</li>
+<li>For accessibility or paratransit needs, contact MTA directly through their website.</li>
+</ol>
+</div>
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>Enroll a Child in Baltimore City Schools</strong>
+<small>Contact MESC, gather documents, and complete placement.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li>Go to the Multilingual Enrollment and Support Center (MESC) at 200 E North Ave, Baltimore, MD 21202. Or start online: <a href="https://www.baltimorecityschools.org/enroll">baltimorecityschools.org/enroll</a></li>
+<li>Bring: proof of address, proof of age (birth certificate or passport), immunization records, and any prior school records. <strong class="verify-flag">VERIFY</strong> the current document list before you go.</li>
+<li>Your child will receive an ESL assessment if English is not their first language.</li>
+<li>If you are not sure which school is zoned for your address, MESC staff can help. Interpretation is available.</li>
+</ol>
+</div>
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>Enroll in Baltimore County Schools</strong>
+<small>Start at your zoned school. The Welcome Center in Catonsville handles English screening.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li>Start at your child's zoned school. Enrollment begins there. Use the School Locator on bcps.org to find it.</li>
+<li>If the school recommends an English (ESOL) screening, call the BCPS Welcome Center at 443-809-6752 to book an appointment. → <a href="https://www.bcps.org/curriculum/academics/esol_and_world_languages/esol/esol_welcome_center">BCPS Welcome Center page</a></li>
+<li>The Welcome Center is at 615 Frederick Rd, Catonsville, MD 21228.</li>
+<li>Bring: proof of address, proof of age, immunization records, prior school records.</li>
+<li>English language development screening will be conducted to determine placement.</li>
+</ol>
+</div>
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>Get a Refugee Health Screening</strong>
+<small>Free health assessment for eligible newcomers. Do this early.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li>Who is eligible: Refugees, asylees, SIV holders, Afghan and Ukrainian humanitarian parolees, Cuban/Haitian entrants, see the <a href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/who-is-eligible-for-benefits/">MORA eligibility page</a>.</li>
+<li>Go to Baltimore Medical System, Highlandtown Healthy Living Center, 3700 Fleet Street, Suite 200, Baltimore, MD 21224.</li>
+<li>Call ahead to schedule: <a href="https://bmsi.org/our-programs/the-refugee-health-program/">bmsi.org</a>. <strong class="verify-flag">VERIFY</strong> current phone number and hours.</li>
+<li>Bring your immigration documents and any medical records you have.</li>
+<li>After your screening, the clinic can connect you to ongoing primary care.</li>
+<li>If you have lost your insurance, Masjid An-Nur Community Health Center may be able to help (for uninsured patients only). Call (443) 478-8122. → <a href="https://annurfoundation.org/health-clinic">annurfoundation.org/health-clinic</a></li>
+</ol>
+</div>
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>Start English Classes (ESL/ESOL)</strong>
+<small>Options for adults, job-seekers, and families in Baltimore.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li>If newly arrived refugee: ask your caseworker first. They can enroll you in MORA-funded English Language Training (ELT) at no cost.</li>
+<li>BCCC Refugee Assistance Program (RAP): Baltimore City Community College offers ESL for refugees. → <a href="https://www.bccc.edu/academics/english-language-services-basic-skills/refugee-assistance-program-rap">BCCC RAP page</a></li>
+<li>Enoch Pratt Library: free ESL classes at some branches, no caseworker required. → <a href="https://www.prattlibrary.org">prattlibrary.org</a></li>
+<li>CASA Baltimore: ESOL classes, 2706 Pulaski Hwy. → <a href="https://wearecasa.org/esol-classes-in-baltimore/">wearecasa.org</a></li>
+<li>CCBC (Baltimore County): continuing education ESOL. → <a href="https://www.ccbcmd.edu/Programs-and-Courses/Continuing-Education/Adult-Education/ESOL/index.html">CCBC ESOL page</a></li>
+</ol>
+</div>
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>Get a Phone &amp; Internet Access</strong>
+<small>Free and low-cost options in Baltimore City.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li>Free home wifi: Project Waves offers free high-speed internet in select Baltimore City buildings. Ask your caseworker or building manager. → <a href="https://www.projectwaves.net/waves-home-internet">Project Waves</a></li>
+<li>Low-cost internet + computers: PCs for People, 2901 E Biddle St, Baltimore. <strong class="verify-flag">VERIFY</strong> current walk-in hours. → <a href="https://www.pcsforpeople.org/locations/baltimore/">PCs for People</a></li>
+<li>Free wifi + computers right now: any Enoch Pratt Free Library branch. No ID required for wifi. → <a href="https://www.prattlibrary.org">prattlibrary.org</a></li>
+<li>Ask your resettlement agency about Lifeline, a federal program for low-income phone plans.</li>
+</ol>
+</div>
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>Avoid Job &amp; Housing Scams</strong>
+<small>Protect yourself from common scams targeting newcomers.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li>Job scam red flags: jobs that ask you to pay money upfront, ask for bank info before hiring, or promise very high pay for little work. → <a href="https://consumer.ftc.gov/articles/job-scams">FTC job scam guide</a></li>
+<li>Rental scam red flags: landlord asks for cash deposit before you see the apartment, price is far below market rate, landlord will not meet in person. → <a href="https://consumer.ftc.gov/articles/rental-listing-scams">FTC rental scam guide</a></li>
+<li>Report scams to the Maryland Office of the Attorney General: <a href="https://oag.maryland.gov/i-need-to/Pages/business-complaints.aspx">oag.maryland.gov</a></li>
+<li>Report hate incidents at <a href="https://nohomeforhate.md.gov">nohomeforhate.md.gov</a> or call the OAG hate crimes hotline.</li>
+</ol>
+</div>
+<div class="guide" data-guide="">
+<button class="guide-toggle" type="button">
+<span>
+<strong>Find Housing &amp; Renter Help</strong>
+<small>Search tools, counseling, and renter protections in Baltimore.</small>
+</span>
+<span class="guide-toggle-label">Show steps</span>
+</button>
+<ol class="guide-steps">
+<li><strong class="verify-flag">Important note:</strong> there are no specialized housing programs specifically for new arrivals in Maryland. You will use general housing resources.</li>
+<li>Search for housing: <a href="https://www.mdhousingsearch.org">MDHousingSearch.org</a>, free with bilingual call center support.</li>
+<li>Housing counseling (free): Southeast CDC, 3323 Eastern Ave, Suite 200, Baltimore. → <a href="https://www.southeastcdc.org/housing-counseling/">southeastcdc.org</a></li>
+<li>Rental assistance: Baltimore City Community Action Partnership (CAP). → <a href="https://www.bmorechildren.com/cap">bmorechildren.com/cap</a></li>
+<li>Renter rights &amp; eviction prevention: <a href="https://www.baltimorecity.gov/dhcd/our-work/resources-for-renters">Baltimore City DHCD renters page</a></li>
+</ol>
+</div>
+</div>
+</section>
+<section class="content-section" id="directory">
+<p class="eyebrow-label">Verified Directory</p>
+<h2>Key Organizations in Baltimore</h2>
+<p class="section-intro">Curated from official sources. Addresses verified where possible. Always call ahead. For a deeper search, use <a href="https://www.charmcare.org">CHARMcare.org</a>.</p>
+<div class="filter-bar">
+<button class="filter-btn is-active" data-filter="All" type="button">All</button>
+<button class="filter-btn" data-filter="Resettlement" type="button">Resettlement</button>
+<button class="filter-btn" data-filter="Health" type="button">Health</button>
+<button class="filter-btn" data-filter="Education" type="button">Education / ESL</button>
+<button class="filter-btn" data-filter="Employment" type="button">Employment</button>
+<button class="filter-btn" data-filter="Housing" type="button">Housing</button>
+<button class="filter-btn" data-filter="Benefits" type="button">Benefits</button>
+<button class="filter-btn" data-filter="Digital" type="button">Digital Access</button>
+</div><div aria-label="Where do you live?" class="area-filter" role="group">
+<span class="area-filter-label">Where do you live?</span>
+<button class="area-btn is-active" data-area-filter="all" type="button">Show all</button>
+<button class="area-btn" data-area-filter="city" type="button">Baltimore City</button>
+<button class="area-btn" data-area-filter="county" type="button">Baltimore County</button>
+<a class="area-help" href="#lookup">Not sure? Check your address</a>
+</div>
+<p class="area-note">Labels show where each service is based or who it mainly serves. Statewide services and "City &amp; County" services appear under both. Some services help people from both areas, so call to check.</p>
+<div class="org-grid">
+<div class="org-card" data-area="both" data-category="Resettlement" data-org="">
+<span class="org-tag">Resettlement</span><span class="org-area org-area-both">City &amp; County</span>
+<h3>IRC Baltimore</h3>
+<p>International Rescue Committee, providing refugee resettlement and integration services for Baltimore metro.</p>
+<p class="org-address">Address: 2601 N Howard St, Suite 225, Baltimore, MD 21218</p><p class="org-phone">Phone: <a href="tel:4103271885">(410) 327-1885</a></p>
+<a href="https://www.rescue.org/united-states/baltimore-md">rescue.org/united-states/baltimore-md</a>
+</div>
+<div class="org-card" data-area="both" data-category="Resettlement" data-org="">
+<span class="org-tag">Resettlement</span><span class="org-area org-area-both">City &amp; County</span>
+<h3>LSSNCA Refugee &amp; Immigrant Services</h3>
+<p>Lutheran Social Services, offering case management, mental health, and workforce support for refugees and SIV holders.</p>
+<p class="org-address">Address: 1730 Twin Springs Rd, Suite 213-214, Baltimore area</p><p class="org-phone">Phone: Main office, Washington DC: <a href="tel:2027233000">(202) 723-3000</a></p>
+<a href="https://lssnca.org/programs/refugee-and-immigrant-services/refugee-immigrant.html">lssnca.org</a>
+</div>
+<div class="org-card" data-area="city" data-category="Resettlement" data-org="">
+<span class="org-tag">City Office</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Baltimore City Mayor's Office of Immigrant Affairs</h3>
+<p>Publishes the official Baltimore newcomer guide and connects immigrants to city resources.</p>
+<p class="org-address">Address: 100 Holliday St, Baltimore, MD 21202</p><p class="org-phone">Phone: <a href="tel:4103968056">(410) 396-8056</a></p>
+<a href="https://www.baltimorecity.gov/mima">baltimorecity.gov/mima</a>
+</div>
+<div class="org-card" data-area="state" data-category="Benefits" data-org="">
+<span class="org-tag">Benefits</span><span class="org-area org-area-state">Statewide</span>
+<h3>MORA, Maryland Office for Refugees &amp; Asylees</h3>
+<p>State office that sets eligibility for refugee programs: employment services, ELT, health screening, cash assistance. Most programs limited to first 5 years of eligible status.</p><p class="org-phone">Phone: Maryland Dept. of Human Services: <a href="tel:18003326347">1-800-332-6347</a></p>
+<a href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/">dhs.maryland.gov, MORA</a>
+</div>
+<div class="org-card" data-area="state" data-category="Benefits" data-org="">
+<span class="org-tag">Referrals</span><span class="org-area org-area-state">Statewide</span>
+<h3>211 Maryland</h3>
+<p>24/7 statewide helpline. Translation in 150+ languages. Food, housing, health, legal, education referrals. Best first call for newcomers.</p>
+<p class="org-address">Phone: call or text 211</p>
+<a href="https://211md.org/resources/new-to-the-us-and-maryland/">211md.org</a>
+</div>
+<div class="org-card" data-area="county" data-category="Health" data-org="">
+<span class="org-tag">Health</span><span class="org-area org-area-county">Baltimore County</span>
+<span class="org-new">New</span>
+<h3>Masjid An-Nur Community Health Center</h3>
+<p>Clinic operated at Masjid An-Nur mosque by volunteer physicians.</p>
+<p class="org-note">Note: for uninsured patients only</p>
+<p class="org-address">Address: 8020 Corporate Dr., Baltimore, MD 21236</p>
+<p class="org-address">Hours: Saturday and Sunday, 9:00 AM to 12:00 PM</p>
+<p class="org-address">Phone: call (443) 478-8122 to request an appointment. They will call you back.</p>
+<a href="https://annurfoundation.org/health-clinic">annurfoundation.org/health-clinic</a>
+</div>
+<div class="org-card" data-area="city" data-category="Health" data-org="">
+<span class="org-tag">Health</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Baltimore Medical System, Refugee Health</h3>
+<p>Refugee health screening and ongoing primary care. Main MORA-listed Baltimore health access point.</p>
+<p class="org-address">Address: 3700 Fleet St, Suite 200, Baltimore, MD 21224 (Highlandtown)</p><p class="org-phone">Phone: <a href="tel:4437033404">(443) 703-3404</a></p>
+<a href="https://bmsi.org/our-programs/the-refugee-health-program/">bmsi.org</a>
+</div>
+<div class="org-card" data-area="city" data-category="Health" data-org="">
+<span class="org-tag">Health</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Healthcare Access Maryland</h3>
+<p>Helps apply for subsidized health insurance and provides care coordination.</p>
+<p class="org-address">Address: 1 N Charles St, Suite 900, Baltimore, MD 21202</p><p class="org-phone">Phone: <a href="tel:4106490521">410-649-0521</a></p>
+<a href="https://www.healthcareaccessmaryland.org">healthcareaccessmaryland.org</a>
+</div>
+<div class="org-card" data-area="city" data-category="Health" data-org="">
+<span class="org-tag">Health</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Health Care for the Homeless</h3>
+<p>Medical care, mental health, dental, and wraparound supports. Good option if uninsured or without stable housing.</p>
+<p class="org-address">Address: 421 Fallsway, Baltimore, MD 21202</p><p class="org-phone">Phone: <a href="tel:4108375533">410-837-5533</a></p>
+<a href="https://www.hchmd.org/">hchmd.org</a></div>
+<div class="org-card" data-area="city" data-category="Education" data-org="">
+<span class="org-tag">Education</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Baltimore City Schools MESC</h3>
+<p>Multilingual Enrollment and Support Center, offering school enrollment, ESL placement, and support for newly arrived families in Baltimore City.</p>
+<p class="org-address">Address: 200 E North Ave, Baltimore, MD 21202</p><p class="org-phone">Phone: MESC questions: <a href="tel:4436424481">443-642-4481</a> | Enrollment: <a href="tel:4103968600">410-396-8600</a></p>
+<a href="https://www.baltimorecityschools.org/enroll">baltimorecityschools.org/enroll</a>
+</div>
+<div class="org-card" data-area="county" data-category="Education" data-org="">
+<span class="org-tag">Education</span><span class="org-area org-area-county">Baltimore County</span>
+<h3>BCPS Multilingual Welcome Center</h3>
+<p>English (ESOL) screening for Baltimore County students. Enrollment starts at the zoned school; if screening is recommended, call 443-809-6752 for an appointment.</p>
+<p class="org-address">Address: 615 Frederick Rd, Catonsville, MD 21228</p>
+<a href="https://www.bcps.org/curriculum/academics/esol_and_world_languages/esol/esol_welcome_center">bcps.org, Welcome Center</a>
+</div>
+<div class="org-card" data-area="city" data-category="Education" data-org="">
+<span class="org-tag">ESL</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>BCCC Refugee Assistance Program (RAP)</h3>
+<p>Baltimore City Community College, offering MORA-funded English language training and refugee support services.</p><p class="org-phone">Phone: Testing and registration: <a href="tel:4105583187">410-558-3187</a></p>
+<a href="https://www.bccc.edu/academics/english-language-services-basic-skills/refugee-assistance-program-rap">bccc.edu, RAP</a>
+</div>
+<div class="org-card" data-area="city" data-category="Education" data-org="">
+<span class="org-tag">ESL / Access</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Enoch Pratt Free Library</h3>
+<p>Free ESL classes, free wifi, computers, and a social worker on site. No agency affiliation needed. Open to all.</p><p class="org-address">Central Library: 400 Cathedral St, Baltimore, MD 21201</p><p class="org-phone">Phone: <a href="tel:4103965430">(410) 396-5430</a></p>
+<a href="https://www.prattlibrary.org">prattlibrary.org, find your nearest branch</a>
+</div>
+<div class="org-card" data-area="city" data-category="Education" data-org="">
+<span class="org-tag">ESL</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>CASA Baltimore ESOL</h3>
+<p>ESOL classes and community services through the Baltimore Welcome Center.</p>
+<p class="org-address">Address: 2706 Pulaski Hwy, Baltimore, MD 21224</p><p class="org-phone">Phone: CASA main line: <a href="tel:18667652272">1-866-765-2272</a></p>
+<a href="https://wearecasa.org/esol-classes-in-baltimore/">wearecasa.org</a>
+</div>
+<div class="org-card" data-area="city" data-category="Employment" data-org="">
+<span class="org-tag">Employment</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>American Job Centers, Baltimore City</h3>
+<p>Career center support, job search, and employment services. Three locations in Baltimore City.</p>
+<p class="org-address">Address: Eastside and Northwest: 850 W. North Ave, Baltimore, MD 21217 | South: 1410 Bush St, Baltimore, MD 21230</p><p class="org-phone">Phone: Eastside: <a href="tel:4103969030">410-396-9030</a> | Northwest: <a href="tel:4103967873">410-396-7873</a> | South Baltimore: <a href="tel:4103961052">410-396-1052</a></p>
+<a href="https://labor.maryland.gov/county/bacity/">labor.maryland.gov</a>
+</div>
+<div class="org-card" data-area="state" data-category="Housing" data-org="">
+<span class="org-tag">Housing</span><span class="org-area org-area-state">Statewide</span>
+<h3>MDHousingSearch.org</h3>
+<p>Free online housing locator for Maryland with bilingual call center support. Start here for apartment searching.</p><p class="org-phone">Phone: Toll-free help: <a href="tel:18774288844">1-877-428-8844</a></p>
+<a href="https://www.mdhousingsearch.org">mdhousingsearch.org</a>
+</div>
+<div class="org-card" data-area="city" data-category="Housing" data-org="">
+<span class="org-tag">Housing</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Southeast CDC, Housing Counseling</h3>
+<p>HUD-certified housing counseling for Baltimore City renters and homebuyers. Includes eviction prevention and rental counseling.</p>
+<p class="org-address">Address: 3323 Eastern Ave, Suite 200, Baltimore, MD 21224</p><p class="org-phone">Phone: <a href="tel:4103423234">410-342-3234</a></p>
+<a href="https://www.southeastcdc.org/housing-counseling/">southeastcdc.org</a>
+</div>
+<div class="org-card" data-area="city" data-category="Digital" data-org="">
+<span class="org-tag">Internet</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>Project Waves</h3>
+<p>Free high-speed home internet for households in select Baltimore City buildings.</p><p class="org-phone">Phone: <a href="tel:4108035146">410-803-5146</a></p>
+<a href="https://www.projectwaves.net/waves-home-internet">projectwaves.net</a>
+</div>
+<div class="org-card" data-area="city" data-category="Digital" data-org="">
+<span class="org-tag">Internet</span><span class="org-area org-area-city">Baltimore City</span>
+<h3>PCs for People, Baltimore</h3>
+<p>Low-cost high-speed internet and refurbished computers for income-qualifying households.</p>
+<p class="org-note">Note: verify before visiting</p>
+<p class="org-address">Address: 2901 E Biddle St, Baltimore, MD 21213</p><p class="org-phone">Phone: <a href="tel:4433967247">443-396-7247</a></p>
+<a href="https://www.pcsforpeople.org/locations/baltimore/">pcsforpeople.org</a>
+</div>
+<div class="org-card" data-area="county" data-category="Resettlement" data-org="">
+<span class="org-tag">Immigrant Services</span><span class="org-area org-area-county">Baltimore County</span>
+<h3>Baltimore County Office of Immigrant Affairs</h3>
+<p>Baltimore County government office for immigrant residents: outreach, language access, and connecting families to County services. The Baltimore County counterpart to the City's Mayor's Office of Immigrant Affairs.</p>
+<p class="org-address">Address: 400 Washington Ave, Towson, MD 21204</p>
+<p class="org-phone">No phone listed. Email: <a href="mailto:immigrantaffairs@baltimorecountymd.gov">immigrantaffairs@baltimorecountymd.gov</a></p>
+<a href="https://www.baltimorecountymd.gov/departments/county-executive/immigrant-affairs">baltimorecountymd.gov, Immigrant Affairs</a>
+</div><div class="org-card" data-area="county" data-category="Education" data-org="">
+<span class="org-tag">ESL</span><span class="org-area org-area-county">Baltimore County</span>
+<h3>CCBC Adult ESOL Classes</h3>
+<p>Free beginning and intermediate English classes at the Community College of Baltimore County. Register in person on a walk-in registration date; new students take a placement test. No phone or mail-in registration.</p>
+<p class="org-phone">Phone: ESOL contact: <a href="tel:4438403070">443-840-3070</a></p>
+<a href="https://www.ccbcmd.edu/Programs-and-Courses/Continuing-Education/Adult-Education/ESOL/index.html">ccbcmd.edu, ESOL</a>
+</div><div class="org-card" data-area="county" data-category="Education" data-org="">
+<span class="org-tag">Library / Access</span><span class="org-area org-area-county">Baltimore County</span>
+<h3>Baltimore County Public Library</h3>
+<p>Free library cards, computers, and wifi at branches across Baltimore County. Ask about New American Services.</p>
+<p class="org-phone">Phone: Main office: <a href="tel:4108876100">410-887-6100</a></p>
+<a href="https://www.bcpl.info/">bcpl.info, find your nearest branch</a>
+</div><div class="org-card" data-area="county" data-category="Employment" data-org="">
+<span class="org-tag">Employment</span><span class="org-area org-area-county">Baltimore County</span>
+<h3>Baltimore County Workforce Development Centers</h3>
+<p>American Job Centers for Baltimore County: job search help, training, and career services. Three locations.</p>
+<p class="org-address">Address: Eastpoint: 7930 Eastern Ave, Baltimore, MD 21224 | Liberty Center: 3637 Offutt Rd, Randallstown, MD 21133 | Hunt Valley: 11101 McCormick Rd, Suite 102, Hunt Valley, MD 21031</p>
+<p class="org-phone">Phone: Eastpoint: <a href="tel:4102889050">410-288-9050 ext. 424</a> | Liberty Center: <a href="tel:4108878912">410-887-8912</a> | Hunt Valley: <a href="tel:4108877940">410-887-7940</a></p>
+<a href="https://labor.maryland.gov/county/baco/">labor.maryland.gov</a>
+</div></div>
+<p class="section-sources">Note: verify addresses before visiting. They change. When in doubt, call ahead or check the organization's official website.</p>
+</section>
+<section class="content-section" id="official">
+<p class="eyebrow-label">Official Sources</p>
+<h2>Official Guides &amp; Resources</h2>
+<p class="section-intro">This site is a companion, not a replacement. These are the authoritative sources. Go here for full information.</p>
+<div class="sources-list">
+<a class="source-card" href="https://www.baltimorecity.gov/mima/welcome-to-baltimore-guide/download">
+<span class="source-tag">PDF</span>
+<h3>Welcome to Baltimore Guide (2023), Baltimore City</h3>
+<p>Official city guide from the Mayor's Office of Immigrant Affairs. Covers all services, rights, and resources. Available in English, Spanish, French, Chinese, Korean, and Arabic.</p>
+</a>
+<a class="source-card" href="https://dhs.maryland.gov/maryland-office-for-refugees-and-asylees/">
+<span class="source-tag">GOV</span>
+<h3>MORA, Maryland Office for Refugees &amp; Asylees</h3>
+<p>Official state eligibility rules and program enrollment points. Best for checking if you qualify for state-funded benefits and finding specific program enrollment locations.</p>
+</a>
+<a class="source-card" href="https://211md.org/resources/new-to-the-us-and-maryland/">
+<span class="source-tag">211</span>
+<h3>211 Maryland, Immigration Help for New Marylanders</h3>
+<p>Web version of 211's newcomer resources. ID, health, housing, legal, and more. 24/7 phone support in 150+ languages.</p>
+</a>
+<a class="source-card" href="https://refugeewelcome.org/state-resources/maryland/">
+<span class="source-tag">ORG</span>
+<h3>Refugee Welcome Collective, Maryland Resources</h3>
+<p>Task-based statewide resource page covering cash/food, documentation, education, health, housing, legal, and more. Includes a local resource map.</p>
+<p class="source-note">Note: this organization suspended operations in January 2025 due to a federal directive. Page may not be actively maintained. Verify any information before acting on it.</p>
+</a>
+<a class="source-card" href="https://www.charmcare.org">
+<span class="source-tag">DIR</span>
+<h3>CHARMcare, Baltimore Services Directory</h3>
+<p>Comprehensive searchable directory for free and reduced-cost services in Baltimore City: food, housing, employment, health, education, and more.</p>
+</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<p class="footer-tagline"><strong>Baltimore Newcomer QuickStart.</strong> A companion to official resources. Not affiliated with any government agency.</p>
+<p class="footer-disclaimer">Informational only. Not legal advice. Services and eligibility change. Verify with agencies directly before acting.</p>
+<p class="footer-contact">To report an outdated link or incorrect information, email <a href="mailto:1031M.Talha@gmail.com">1031M.Talha@gmail.com</a>. Last reviewed: March 2026.</p>
+<p class="footer-built-for">Built for the Afghan SIV and newcomer community in Baltimore City &amp; County.</p>
+</footer>
+<script src="script.js"></script>
+<script data-i18n="skip" defer="" src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script data-i18n="skip" defer="" src="lookup.js"></script>
+<!-- i18n:widget:start -->
+<div class="gt-box" id="google_translate_element"></div>
+<script src="translate.js"></script>
+<!-- i18n:widget:end -->
 </body>
 </html>

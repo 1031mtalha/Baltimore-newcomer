@@ -73,16 +73,25 @@
     if (geoid === CITY) {
       return say(where + '<strong>' + subject + ' is in Baltimore City.</strong>' +
         '<p>Use Baltimore City and statewide services. Baltimore County programs may not serve you.' +
-        ' City contact for immigrant families: <a href="' + CITY_OFFICE + '">Mayor’s Office of Immigrant Affairs</a>.</p>' + note, 'city');
+        ' City contact for immigrant families: <a href="' + CITY_OFFICE + '">Mayor’s Office of Immigrant Affairs</a>.</p>' + showLink('city', 'Baltimore City') + note, 'city');
     }
     if (geoid === COUNTY) {
       return say(where + '<strong>' + subject + ' is in Baltimore County.</strong>' +
         '<p>Use Baltimore County and statewide services. Many resources on this page are Baltimore City programs and may not serve you.' +
-        ' County contact for immigrant families: <a href="' + COUNTY_OFFICE + '">Baltimore County Office of Immigrant Affairs</a>.</p>' + note, 'county');
+        ' County contact for immigrant families: <a href="' + COUNTY_OFFICE + '">Baltimore County Office of Immigrant Affairs</a>.</p>' + showLink('county', 'Baltimore County') + note, 'county');
     }
     return say(where + '<strong>' + subject + ' is outside Baltimore City and Baltimore County.</strong>' +
       '<p>Call or text 211 to find services where you live.</p>' + note, 'outside');
   }
+
+  function showLink(area, name) {
+    return '<p><a href="#directory" class="lookup-show" data-area="' + area + '">Show services for ' + name + ' \u2192</a></p>';
+  }
+
+  result.addEventListener('click', function (e) {
+    var l = e.target.closest('.lookup-show');
+    if (l && window.setAreaFilter) window.setAreaFilter(l.dataset.area);
+  });
 
   function escapeHtml(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
