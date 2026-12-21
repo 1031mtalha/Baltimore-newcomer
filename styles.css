@@ -601,3 +601,13 @@ body { top: 0 !important; position: static !important; }
 @media (max-width: 700px) {
   .gt-box { position: static; display: inline-block; margin: 16px; box-shadow: none; }
 }
+
+/* Medicaid alert banner and help page */
+.alert-banner {
+  display: block; background: var(--accent-2); color: var(--accent-2-ink);
+  text-align: center; padding: 13px 20px; font-size: 15px; line-height: 1.5; text-decoration: none;
+}
+.alert-banner:hover, .alert-banner:focus-visible { text-decoration: underline; }
+.hero-compact h1 { font-size: 38px; }
+.plain-list .day-text { flex: 1; }
+.rights-callout p + p { margin-top: 8px; }
