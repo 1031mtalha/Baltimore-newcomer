@@ -622,3 +622,5 @@ body { top: 0 !important; position: static !important; }
 .hero-compact h1 { font-size: 38px; }
 .plain-list .day-text { flex: 1; }
 .rights-callout p + p { margin-top: 8px; }
+/* Banner text is still English on the Dari page. Remove this once it is translated. */
+[dir="rtl"] .alert-banner { direction: ltr; }
